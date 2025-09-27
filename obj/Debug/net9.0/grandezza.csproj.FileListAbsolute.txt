@@ -1,0 +1,14 @@
+c:\Users\boums\Pictures\exercise\bin\Debug\net9.0\grandezza.exe
+c:\Users\boums\Pictures\exercise\bin\Debug\net9.0\grandezza.deps.json
+c:\Users\boums\Pictures\exercise\bin\Debug\net9.0\grandezza.runtimeconfig.json
+c:\Users\boums\Pictures\exercise\bin\Debug\net9.0\grandezza.dll
+c:\Users\boums\Pictures\exercise\bin\Debug\net9.0\grandezza.pdb
+c:\Users\boums\Pictures\exercise\obj\Debug\net9.0\grandezza.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\boums\Pictures\exercise\obj\Debug\net9.0\grandezza.AssemblyInfoInputs.cache
+c:\Users\boums\Pictures\exercise\obj\Debug\net9.0\grandezza.AssemblyInfo.cs
+c:\Users\boums\Pictures\exercise\obj\Debug\net9.0\grandezza.csproj.CoreCompileInputs.cache
+c:\Users\boums\Pictures\exercise\obj\Debug\net9.0\grandezza.dll
+c:\Users\boums\Pictures\exercise\obj\Debug\net9.0\refint\grandezza.dll
+c:\Users\boums\Pictures\exercise\obj\Debug\net9.0\grandezza.pdb
+c:\Users\boums\Pictures\exercise\obj\Debug\net9.0\grandezza.genruntimeconfig.cache
+c:\Users\boums\Pictures\exercise\obj\Debug\net9.0\ref\grandezza.dll
